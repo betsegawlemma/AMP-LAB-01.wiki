@@ -10,3 +10,4 @@ The topics covered in this session includes
 2. Using the UI editor provided in android studio version 3.3 to easily create UI components
 2. Using Intent to start new Activity 
 4. Pass data between activities using Intents 
+5. Use RecyclerView to create list of items
